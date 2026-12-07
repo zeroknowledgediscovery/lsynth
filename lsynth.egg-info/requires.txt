@@ -1,7 +1,0 @@
-scikit-learn
-scipy
-numpy
-pandas
-quasinet>=0.1.63
-scipy
-sdv>=1.8
